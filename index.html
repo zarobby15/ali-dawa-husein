@@ -1,0 +1,460 @@
+<!DOCTYPE html>
+<html lang="en">
+
+  <head>
+    <meta charset="UTF-8">
+    <title>ali dawa hussein</title>
+    
+
+  </head>
+    
+  <body>
+  <!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <!-- Open Graph untuk WhatsApp & sosmed -->
+  <meta property="og:title" content="Ali Dawa Husein - Duta PMI" />
+  <meta property="og:description" content="Portfolio saya — project, skill, dan kontak." />
+  <meta property="og:image" content="https://i.ibb.co/99KWsQKd/Whats-App-Image-2026-03-21-at-15-00-53.jpg" />
+  <meta property="og:url" content="https://alidawahusein.netlify.app/" />
+  <meta property="og:type" content="website" />
+<title>Ali Dawa Hussein — Duta PMI</title>
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+
+:root{
+  --ink:#0f1117;
+  --surface:#f5f4ef;
+  --gold:#c9a84c;
+  --gold-lt:#f0dfa0;
+  --muted:#7a7a85;
+  --white:#ffffff;
+  --radius:16px;
+  --shadow:0 8px 40px rgba(0,0,0,.09);
+}
+
+html{scroll-behavior:smooth}
+
+body{
+  font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',system-ui,sans-serif;
+  background:var(--surface);
+  color:var(--ink);
+  line-height:1.65;
+  overflow-x:hidden;
+}
+
+/* NAV */
+nav{
+  position:fixed;top:0;left:0;right:0;z-index:100;
+  display:flex;align-items:center;justify-content:space-between;
+  padding:16px 24px;
+  background:rgba(245,244,239,.93);
+  backdrop-filter:blur(14px);
+  border-bottom:1px solid rgba(201,168,76,.2);
+}
+.nav-logo{font-size:.97rem;font-weight:700;letter-spacing:.01em;color:var(--ink)}
+.nav-links{display:flex;gap:22px;list-style:none}
+.nav-links a{
+  font-size:.72rem;font-weight:600;letter-spacing:.1em;
+  text-transform:uppercase;color:var(--muted);text-decoration:none;
+  transition:color .2s;
+}
+.nav-links a:hover{color:var(--gold)}
+
+/* HERO */
+.hero{
+  min-height:100vh;
+  display:flex;flex-direction:column;align-items:center;justify-content:center;
+  text-align:center;padding:120px 24px 80px;
+  position:relative;overflow:hidden;
+}
+.hero::before{
+  content:'';position:absolute;inset:0;
+  background:
+    radial-gradient(ellipse 70% 50% at 50% 0%,rgba(201,168,76,.13) 0%,transparent 70%),
+    radial-gradient(ellipse 40% 40% at 90% 85%,rgba(201,168,76,.07) 0%,transparent 60%);
+  pointer-events:none;
+}
+
+.avatar-wrap{position:relative;display:inline-block;margin-bottom:28px}
+.avatar-ring{
+  position:absolute;inset:-5px;border-radius:50%;
+  background:conic-gradient(from 0deg,var(--gold),var(--gold-lt),var(--gold));
+  animation:spin 8s linear infinite;
+}
+@keyframes spin{to{transform:rotate(360deg)}}
+.avatar{
+  position:relative;width:190px;height:210px;border-radius:50%;
+  object-fit:cover;object-position:top center; 
+  border:4px solid var(--surface);display:block;
+}
+
+.badge{
+  display:inline-flex;align-items:center;gap:6px;
+  background:linear-gradient(135deg,var(--gold),#e8c96b);
+  color:#fff;font-size:.7rem;font-weight:700;letter-spacing:.1em;
+  text-transform:uppercase;padding:7px 18px;border-radius:999px;
+  margin-bottom:20px;box-shadow:0 4px 18px rgba(201,168,76,.4);
+  animation:fadeUp .6s ease both;
+}
+
+.hero-name{
+  font-size:clamp(2rem,9vw,3.8rem);font-weight:800;line-height:1.1;
+  letter-spacing:-.02em;margin-bottom:12px;
+  animation:fadeUp .6s .1s ease both;
+}
+.hero-name em{font-style:normal;color:var(--gold)}
+
+.hero-sub{
+  font-size:clamp(.88rem,3.5vw,.98rem);color:var(--muted);
+  margin-bottom:36px;font-weight:400;
+  animation:fadeUp .6s .2s ease both;
+}
+
+.btn{
+  display:inline-block;background:var(--ink);color:#fff;
+  font-size:.83rem;font-weight:700;letter-spacing:.07em;
+  text-transform:uppercase;padding:14px 38px;border-radius:999px;
+  text-decoration:none;transition:transform .2s,box-shadow .2s,background .2s;
+  box-shadow:0 4px 20px rgba(15,17,23,.18);
+  animation:fadeUp .6s .3s ease both;
+}
+.btn:hover{background:var(--gold);transform:translateY(-2px);box-shadow:0 8px 28px rgba(201,168,76,.4)}
+
+.scroll-hint{
+  position:absolute;bottom:28px;left:50%;transform:translateX(-50%);
+  display:flex;flex-direction:column;align-items:center;gap:5px;
+  font-size:.67rem;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);
+  animation:bob 2s ease infinite;
+}
+.scroll-hint::after{content:'';width:1px;height:32px;background:linear-gradient(to bottom,var(--muted),transparent)}
+@keyframes bob{0%,100%{transform:translateX(-50%) translateY(0)}50%{transform:translateX(-50%) translateY(6px)}}
+
+/* SECTIONS */
+.section{padding:72px 24px;max-width:660px;margin:0 auto}
+.sec-label{
+  font-size:.7rem;font-weight:700;letter-spacing:.16em;
+  text-transform:uppercase;color:var(--gold);margin-bottom:8px;
+}
+.sec-title{
+  font-size:clamp(1.5rem,5vw,2.1rem);font-weight:800;line-height:1.2;
+  margin-bottom:26px;letter-spacing:-.01em;
+}
+
+/* ABOUT */
+.about-text{color:#3a3a45;margin-bottom:26px;font-size:.95rem}
+.info-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.info-card{
+  background:var(--white);border-radius:var(--radius);
+  padding:16px 18px;box-shadow:var(--shadow);
+  border-left:3px solid var(--gold);
+}
+.info-label{font-size:.67rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);margin-bottom:4px}
+.info-val{font-size:.87rem;font-weight:700;color:var(--ink);line-height:1.35}
+
+/* ACTIVITY */
+.cards{display:grid;gap:14px}
+.act-card{
+  background:var(--white);border-radius:var(--radius);
+  padding:20px 22px;box-shadow:var(--shadow);
+  cursor:pointer;display:flex;align-items:center;justify-content:space-between;
+  border:1.5px solid transparent;
+  transition:transform .22s,box-shadow .22s,border-color .22s;
+  user-select:none;-webkit-user-select:none;
+}
+.act-card:hover{transform:translateY(-3px);box-shadow:0 14px 40px rgba(0,0,0,.12);border-color:var(--gold-lt)}
+.act-card:active{transform:scale(.97)}
+.card-l{display:flex;align-items:center;gap:14px}
+.card-ico{
+  width:44px;height:44px;border-radius:12px;
+  background:linear-gradient(135deg,var(--gold),#e8c96b);
+  display:flex;align-items:center;justify-content:center;
+  font-size:1.25rem;flex-shrink:0;
+}
+.card-name{font-weight:700;font-size:.95rem;margin-bottom:2px}
+.card-sub{font-size:.68rem;font-weight:600;letter-spacing:.07em;text-transform:uppercase;color:var(--muted)}
+.card-arr{font-size:1.1rem;color:var(--gold);transition:transform .22s}
+.act-card:hover .card-arr{transform:translateX(4px)}
+
+/* ACHIEVEMENT */
+.ach-card{
+  background:linear-gradient(135deg,#0f1117 0%,#1c1f2e 100%);
+  border-radius:var(--radius);padding:30px 26px;
+  color:#fff;display:flex;gap:18px;align-items:flex-start;
+  box-shadow:0 12px 50px rgba(15,17,23,.22);
+  position:relative;overflow:hidden;
+}
+.ach-card::after{
+  content:'★';position:absolute;right:-8px;top:-18px;
+  font-size:7rem;opacity:.04;line-height:1;pointer-events:none;
+}
+.ach-ico{font-size:2.2rem;flex-shrink:0}
+.ach-lbl{font-size:.67rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--gold);margin-bottom:7px}
+.ach-ttl{font-size:1.15rem;font-weight:800;line-height:1.35}
+.ach-sub{font-size:.8rem;color:rgba(255,255,255,.5);margin-top:5px}
+
+/* CONTACT */
+.contact-grid{display:grid;gap:12px}
+.con-item{
+  background:var(--white);border-radius:var(--radius);
+  padding:17px 20px;display:flex;align-items:center;gap:14px;
+  box-shadow:var(--shadow);font-size:.9rem;font-weight:500;color:var(--muted);
+  text-decoration:none;transition:color .2s,transform .2s,box-shadow .2s;
+}
+.con-item:hover{color:var(--ink);transform:translateY(-2px);box-shadow:0 10px 30px rgba(0,0,0,.1)}
+.con-ico{
+  width:40px;height:40px;border-radius:10px;background:var(--surface);
+  display:flex;align-items:center;justify-content:center;font-size:1.1rem;flex-shrink:0;
+}
+
+/* FOOTER */
+footer{text-align:center;padding:28px 24px 52px;font-size:.74rem;color:var(--muted);letter-spacing:.04em}
+footer span{color:var(--gold)}
+
+/* MODAL */
+.overlay{
+  position:fixed;inset:0;z-index:200;
+  background:rgba(15,17,23,.55);backdrop-filter:blur(6px);
+  display:flex;align-items:flex-end;justify-content:center;
+  opacity:0;pointer-events:none;transition:opacity .28s;
+}
+.overlay.open{opacity:1;pointer-events:all}
+.modal{
+  background:var(--white);border-radius:24px 24px 0 0;
+  padding:28px 26px 52px;width:100%;max-width:480px;
+  transform:translateY(100%);
+  transition:transform .35s cubic-bezier(.22,1,.36,1);
+}
+.overlay.open .modal{transform:translateY(0)}
+.modal-handle{width:38px;height:4px;border-radius:99px;background:#e0e0e0;margin:0 auto 22px}
+.modal-ico{
+  font-size:2rem;width:56px;height:56px;border-radius:14px;
+  background:linear-gradient(135deg,var(--gold),#e8c96b);
+  display:flex;align-items:center;justify-content:center;margin-bottom:16px;
+}
+.modal-cat{font-size:.67rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--gold);margin-bottom:5px}
+.modal-title{font-size:1.2rem;font-weight:800;margin-bottom:12px;line-height:1.35}
+.modal-desc{font-size:.9rem;color:#4a4a55;line-height:1.75}
+.modal-btn{
+  display:block;width:100%;margin-top:26px;
+  background:var(--ink);color:#fff;border:none;border-radius:999px;
+  padding:14px;font-size:.84rem;font-weight:700;letter-spacing:.07em;
+  text-transform:uppercase;cursor:pointer;transition:background .2s;
+  font-family:inherit;
+}
+.modal-btn:hover{background:var(--gold)}
+
+/* ANIMATIONS */
+@keyframes fadeUp{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:translateY(0)}}
+.reveal{opacity:0;transform:translateY(22px);transition:opacity .55s ease,transform .55s ease}
+.reveal.on{opacity:1;transform:none}
+
+/* MOBILE */
+@media(max-width:460px){
+  .info-grid{grid-template-columns:1fr}
+  nav{padding:14px 18px}
+  .nav-links{gap:16px}
+  .section{padding:60px 18px}
+}
+@media(min-width:768px){
+  .overlay{align-items:center}
+  .modal{border-radius:24px;margin:auto}
+}
+</style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav>
+  <span class="nav-logo">Ali Dawa Hussein</span>
+  <ul class="nav-links">
+    <li><a href="#about">Profil</a></li>
+    <li><a href="#activity">Aktivitas</a></li>
+    <li><a href="#contact">Kontak</a></li>
+  </ul>
+</nav>
+
+<!-- HERO -->
+<section class="hero" id="home">
+  <div class="avatar-wrap">
+    <div class="avatar-ring"></div>
+    <img class="avatar"
+      src="https://i.ibb.co/99KWsQKd/Whats-App-Image-2026-03-21-at-15-00-53.jpg"
+      alt="Ali Dawa Hussein"
+    />
+  </div>
+
+  <div class="badge">★ &nbsp;Duta Favorit PMI 2025–2026</div>
+
+  <h1 class="hero-name">Ali Dawa <em>Hussein</em></h1>
+
+  <p class="hero-sub">Mahasiswa PMI &nbsp;|&nbsp; Duta &nbsp;|&nbsp; Anggota KAMMI</p>
+
+  <a href="#about" class="btn">Lihat Profil</a>
+
+  <div class="scroll-hint">Scroll</div>
+</section>
+
+<!-- ABOUT -->
+<section class="section" id="about">
+  <p class="sec-label reveal">Tentang Saya</p>
+  <h2 class="sec-title reveal">Siapa Ali Dawa?</h2>
+  <p class="about-text reveal">
+    Saya adalah mahasiswa aktif Program Studi Pengembangan Masyarakat Islam di
+    UIN Sultan Maulana Hasanuddin Banten. Dengan semangat kontribusi nyata,
+    saya aktif di organisasi KAMMI dan kegiatan volunteer pengabdian masyarakat —
+    percaya bahwa perubahan sosial dimulai dari langkah kecil yang konsisten.
+  </p>
+  <div class="info-grid reveal">
+    <div class="info-card">
+      <div class="info-label">Universitas</div>
+      <div class="info-val">UIN Sultan Maulana Hasanuddin Banten</div>
+    </div>
+    <div class="info-card">
+      <div class="info-label">Fakultas</div>
+      <div class="info-val">Dakwah</div>
+    </div>
+    <div class="info-card">
+      <div class="info-label">Program Studi</div>
+      <div class="info-val">Pengembangan Masyarakat Islam</div>
+    </div>
+    <div class="info-card">
+      <div class="info-label">NIM</div>
+      <div class="info-val">251403001</div>
+    </div>
+  </div>
+</section>
+
+<!-- ACTIVITY -->
+<section class="section" id="activity">
+  <p class="sec-label reveal">Pengalaman & Aktivitas</p>
+  <h2 class="sec-title reveal">Yang Saya Lakukan</h2>
+  <div class="cards">
+    <div class="act-card reveal" data-key="kammi">
+      <div class="card-l">
+        <div class="card-ico">🕌</div>
+        <div>
+          <div class="card-name">KAMMI</div>
+          <div class="card-sub">Organisasi Kemahasiswaan</div>
+        </div>
+      </div>
+      <div class="card-arr">→</div>
+    </div>
+    <div class="act-card reveal" data-key="volunteer">
+      <div class="card-l">
+        <div class="card-ico">🤝</div>
+        <div>
+          <div class="card-name">Volunteer</div>
+          <div class="card-sub">Pengabdian Masyarakat</div>
+        </div>
+      </div>
+      <div class="card-arr">→</div>
+    </div>
+  </div>
+</section>
+
+<!-- ACHIEVEMENT -->
+<section class="section" id="achievement">
+  <p class="sec-label reveal">Prestasi</p>
+  <h2 class="sec-title reveal">Pencapaian</h2>
+  <div class="ach-card reveal">
+    <div class="ach-ico">🏆</div>
+    <div>
+      <div class="ach-lbl">Penghargaan Bergengsi</div>
+      <div class="ach-ttl">Duta Favorit Pengembangan Masyarakat Islam</div>
+      <div class="ach-sub">Periode 2025 – 2026 &nbsp;·&nbsp; UIN SMH Banten</div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section class="section" id="contact">
+  <p class="sec-label reveal">Kontak</p>
+  <h2 class="sec-title reveal">Hubungi Saya</h2>
+  <div class="contact-grid reveal">
+    <a class="con-item" href="https://www.instagram.com/ali_alhuseyn_?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw==" target="_blank" rel="noopener">
+      <div class="con-ico">📸</div>
+      @ali_alhuseyn_
+    </a>
+    <a class="con-item" href="https://wa.me/6282227019212" target="_blank" rel="noopener">
+      <div class="con-ico">💬</div>
+      +62 822-2701-9212
+    </a>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  &copy; 2026 &nbsp;<span>Ali Dawa Hussein</span>&nbsp; · Mahasiswa PMI · UIN SMH Banten
+</footer>
+
+<!-- MODAL -->
+<div class="overlay" id="overlay">
+  <div class="modal">
+    <div class="modal-handle"></div>
+    <div class="modal-ico" id="mIco"></div>
+    <div class="modal-cat" id="mCat"></div>
+    <h3 class="modal-title" id="mTtl"></h3>
+    <p class="modal-desc" id="mDesc"></p>
+    <button class="modal-btn" id="mClose">Tutup</button>
+  </div>
+</div>
+
+<script>
+var DATA={
+  kammi:{
+    ico:'🕌',cat:'Organisasi',
+    ttl:'Kesatuan Aksi Mahasiswa Muslim Indonesia (KAMMI)',
+    desc:'KAMMI adalah organisasi kemahasiswaan berbasis Islam yang fokus pada pemberdayaan generasi muda muslim. Sebagai anggota aktif, Ali terlibat dalam kajian keislaman, pemberdayaan sosial, serta advokasi isu mahasiswa dan masyarakat. KAMMI menjadi wadah Ali dalam mengasah kepemimpinan dan mengaktualisasikan nilai-nilai Islam dalam kehidupan nyata.'
+  },
+  volunteer:{
+    ico:'🤝',cat:'Pengalaman',
+    ttl:'Volunteer Pengabdian Masyarakat',
+    desc:'Ali aktif sebagai relawan dalam berbagai kegiatan pengabdian masyarakat — mulai dari program literasi, bantuan sosial, hingga pemberdayaan komunitas. Pengalaman ini memperkuat pemahaman Ali tentang isu-isu sosial riil dan menegaskan komitmennya untuk berkontribusi nyata bagi masyarakat, selaras dengan nilai-nilai PMI.'
+  }
+};
+
+var overlay=document.getElementById('overlay');
+var mIco=document.getElementById('mIco');
+var mCat=document.getElementById('mCat');
+var mTtl=document.getElementById('mTtl');
+var mDesc=document.getElementById('mDesc');
+var mClose=document.getElementById('mClose');
+
+function openModal(key){
+  var d=DATA[key];
+  mIco.textContent=d.ico;
+  mCat.textContent=d.cat;
+  mTtl.textContent=d.ttl;
+  mDesc.textContent=d.desc;
+  overlay.classList.add('open');
+  document.body.style.overflow='hidden';
+}
+function closeModal(){
+  overlay.classList.remove('open');
+  document.body.style.overflow='';
+}
+
+document.querySelectorAll('.act-card').forEach(function(c){
+  c.addEventListener('click',function(){openModal(c.dataset.key);});
+});
+mClose.addEventListener('click',closeModal);
+overlay.addEventListener('click',function(e){if(e.target===overlay)closeModal();});
+document.addEventListener('keydown',function(e){if(e.key==='Escape')closeModal();});
+
+// Scroll reveal
+var obs=new IntersectionObserver(function(entries){
+  entries.forEach(function(e){
+    if(e.isIntersecting){e.target.classList.add('on');obs.unobserve(e.target);}
+  });
+},{threshold:0.1});
+document.querySelectorAll('.reveal').forEach(function(el){obs.observe(el);});
+</script>
+</body>
+</html>
+    
+  </body>
+  
+</html>
